@@ -5,7 +5,7 @@
 		<AssemblyName>Sitl.PdfHelper</AssemblyName>
 		<RootNamespace>Sitl.Pdf</RootNamespace>
 
-		<Version>1.6.2</Version>
+		<Version>1.6.3</Version>
 
 		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 		<GenerateDocumentationFile>true</GenerateDocumentationFile>
